@@ -1,3 +1,4 @@
 # docs: spell out the stats aggregation steps notes
 - record the refund path
 - ops the correlation id
+- note the cost step
